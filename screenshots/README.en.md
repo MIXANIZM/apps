@@ -6,7 +6,7 @@ A Windows program that takes screenshots and opens them right away in a simple e
 
 The program's own menus and buttons are in Russian.
 
-**[Download the installer](https://github.com/MIXANIZM/apps/releases/download/screenshots-v0.10.0/Screenshots-Setup.exe)** (version 0.10.0, less than 1 MB)
+**[Download the installer](https://github.com/MIXANIZM/apps/releases/download/screenshots-v0.11.0/Screenshots-Setup.exe)** (version 0.11.0, less than 1 MB)
 
 ![Editor with arrows, frames, text and covering](images/editor.png)
 
@@ -44,7 +44,7 @@ You can change the capture keys in the settings (“Настройки”), choo
 
 ## Updates
 
-Once a day the program checks for a new version. If there is one, it asks whether to update. After “Yes” it downloads the installer, verifies its checksum and installs it. Your settings are kept. You can turn the check off in the settings.
+Once a day the program checks for a new version. If there is one, it asks whether to update. After “Yes” it downloads the installer, verifies its checksum and installs it. Your settings are kept. You can turn the daily check off in the settings; the “Проверить” (Check) button next to it looks for an update right away.
 
 ## How to remove
 
@@ -55,6 +55,8 @@ Open Windows Settings → Apps → Installed apps, find Screenshots © mixanizm 
 Your screenshots are never sent anywhere. No accounts or keys are needed. The program goes online only for updates: it reads a file with the version number on GitHub and, if you agree, downloads the installer from there. GitHub then sees your IP address and the program's version number.
 
 ## What is new
+
+**0.11.0**: the “Проверить” (Check) button in the settings looks for a new version right away.
 
 **0.10.0**: you can choose the folder for saved pictures in the settings.
 
