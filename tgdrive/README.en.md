@@ -4,7 +4,7 @@
 
 A personal cloud drive for Windows. Your files are kept encrypted in your own private Telegram channel, and you use them like an ordinary folder on your computer.
 
-**[Download TgDrive 0.8.0](https://github.com/MIXANIZM/apps/releases/download/tgdrive-v0.8.0/TgDrive-Setup.exe)** (Windows 10 and 11, 64-bit, about 14 MB)
+**[Download TgDrive 0.9.0](https://github.com/MIXANIZM/apps/releases/download/tgdrive-v0.9.0/TgDrive-Setup.exe)** (Windows 10 and 11, 64-bit, about 14 MB)
 
 The program itself speaks Russian only for now. The button names below are given as you will see them.
 
@@ -12,7 +12,7 @@ The program itself speaks Russian only for now. The button names below are given
 
 * **A synced folder.** Choose a folder, and everything in it goes to the cloud and to your other computers by itself.
 * **Files that take no space.** A file is visible in the folder but is downloaded only when you open it. For each file you choose: in the cloud, on the computer, or both.
-* **A window like Explorer.** Folders, search, thumbnails, drag and drop. Video and music play at once, without downloading.
+* **A window like Explorer.** Folders, search, thumbnails, uploading and moving by drag and drop. Video and music play at once, without downloading.
 * **Earlier versions and a trash.** A changed file is saved as a new version; a deleted one stays in the trash for 30 days.
 * **Encryption.** Files and their names are encrypted on your computer. Telegram sees only encrypted attachments.
 * **Proxy.** MTProto and SOCKS5, if Telegram is blocked where you are.
@@ -44,6 +44,7 @@ Install the program, click «У меня уже есть ключ» (I already h
 | `F2` | Rename |
 | `Delete` | Move to the trash |
 | `Ctrl+A` | Select all |
+| `Ctrl+X`, `Ctrl+V` | Move to another folder |
 | `Ctrl+Shift+N` | New folder |
 | `Backspace` or `Alt+←` | Back |
 | `Alt+→`, `Alt+↑` | Forward, one folder up |
@@ -70,6 +71,11 @@ Everything else is in the right-click menu.
 * Do not delete or edit messages in the drive's channel by hand.
 
 ## What's new
+
+**0.9.0**
+
+* Files and folders can be dragged onto a folder in the list or in the side panel. Without the mouse: «Вырезать» (Cut) and «Вставить» (Paste) in the menu, `Ctrl+X` and `Ctrl+V`.
+* Thumbnails of pictures in the cloud appear without opening the file. For this the program downloads pictures of up to 10 MB when they are visible in the list. To switch it off: «Настройки» (Settings), «Миниатюры» (Thumbnails).
 
 **0.8.0**
 
