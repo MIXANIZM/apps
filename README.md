@@ -6,6 +6,6 @@
 |---|---|---|
 | **[Translator](translator/README.md)** ([English](translator/README.en.md)) | Переводчик в трее: выделенный текст, область экрана, то, что вы пишете | [Скачать](https://github.com/MIXANIZM/apps/releases/download/translator-v0.5.0/Translator-Setup.exe) |
 | **[Screenshots](screenshots/README.md)** ([English](screenshots/README.en.md)) | Снимки экрана и редактор к ним | [Скачать](https://github.com/MIXANIZM/apps/releases/download/screenshots-v0.9.0/Screenshots-Setup.exe) |
-| **Диск в Telegram** | Облачный диск в вашем закрытом канале Telegram | скоро |
+| **[TgDrive](tgdrive/README.md)** ([English](tgdrive/README.en.md)) | Личный облачный диск: файлы лежат зашифрованными в вашем закрытом канале Telegram | [Скачать](https://github.com/MIXANIZM/apps/releases/download/tgdrive-v0.8.0/TgDrive-Setup.exe) |
 
 Windows может предупредить о неизвестном издателе: у программ нет платной цифровой подписи.
