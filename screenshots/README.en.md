@@ -6,7 +6,7 @@ A Windows program that takes screenshots and opens them right away in a simple e
 
 The program's own menus and buttons are in Russian.
 
-**[Download the installer](https://github.com/MIXANIZM/apps/releases/download/screenshots-v0.9.0/Screenshots-Setup.exe)** (version 0.9.0, less than 1 MB)
+**[Download the installer](https://github.com/MIXANIZM/apps/releases/download/screenshots-v0.10.0/Screenshots-Setup.exe)** (version 0.10.0, less than 1 MB)
 
 ![Editor with arrows, frames, text and covering](images/editor.png)
 
@@ -35,7 +35,7 @@ It needs 64-bit Windows 10 or 11.
 | Ctrl+C, Ctrl+S | Copy, save (in the editor) |
 | Ctrl+Z, Ctrl+Y | Undo, redo (in the editor) |
 
-You can change the capture keys in the settings (“Настройки”) and make the program start with Windows there.
+You can change the capture keys in the settings (“Настройки”), choose the folder for saved pictures and make the program start with Windows there. The usual folder is “Screenshots mixanizm” in your Pictures.
 
 - **Hiding private data.** Use the “Закрыть” (Cover) tool: it paints over the place with a solid colour, and the finished picture holds no data under it. The mosaic only blurs, so do not use it for passwords.
 - **Recent screenshots.** The last five are in the menu of the icon near the clock. They are kept in memory only and disappear when you exit the program.
@@ -55,5 +55,7 @@ Open Windows Settings → Apps → Installed apps, find Screenshots © mixanizm 
 Your screenshots are never sent anywhere. No accounts or keys are needed. The program goes online only for updates: it reads a file with the version number on GitHub and, if you agree, downloads the installer from there. GitHub then sees your IP address and the program's version number.
 
 ## What is new
+
+**0.10.0**: you can choose the folder for saved pictures in the settings.
 
 **0.9.0**: the first public version, with an installer, removal through Windows Settings and updates.
