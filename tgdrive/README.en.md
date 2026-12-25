@@ -6,7 +6,7 @@ A personal cloud drive for Windows and Android. Your files are kept encrypted in
 
 **[Download TgDrive 0.10.1 for Windows](https://github.com/MIXANIZM/apps/releases/download/tgdrive-v0.10.1/TgDrive-Setup.exe)** (Windows 10 and 11, 64-bit, about 14 MB)
 
-**[Download TgDrive 0.10.1 for Android](https://github.com/MIXANIZM/apps/releases/download/tgdrive-v0.10.1/TgDrive.apk)** (Android 11 or newer, less than 1 MB, a trial version)
+**[Download TgDrive 0.10.2 for Android](https://github.com/MIXANIZM/apps/releases/download/tgdrive-v0.10.2/TgDrive.apk)** (Android 11 or newer, less than 1 MB, a trial version)
 
 The program and the app speak Russian only for now. The button names below are given as you will see them.
 
@@ -85,6 +85,11 @@ Everything else is in the right-click menu.
 * Do not delete or edit messages in the drive's channel by hand.
 
 ## What's new
+
+**0.10.2, Android only**
+
+* Files and photos are selected with a long press. Without lifting the finger, move it over the neighbours to select them too. A file's menu opens with the three dots or with «Ещё» (More) at the bottom; it also has «Выбрать всё» (Select all).
+* Files that are on the phone are marked with a green dot. Under «Ещё» (More) a small green phone can be chosen instead.
 
 **0.10.1**
 
