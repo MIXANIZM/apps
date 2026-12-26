@@ -4,7 +4,7 @@
 
 A small translator for Windows. It sits next to the clock and translates selected text, any part of the screen, and what you write.
 
-**[Download Translator 0.6.0](https://github.com/MIXANIZM/apps/releases/download/translator-v0.6.0/Translator-Setup.exe)** (Windows 10 and 11, 64-bit, about 7 MB)
+**[Download Translator 0.7.0](https://github.com/MIXANIZM/apps/releases/download/translator-v0.7.0/Translator-Setup.exe)** (Windows 10 and 11, 64-bit, about 7 MB)
 
 The program's own menus and windows are in Russian.
 
@@ -15,7 +15,7 @@ The program's own menus and windows are in Russian.
 * **Replacing.** The selected text is replaced by its translation.
 * **Writing in a style.** Business, friendly, polite, short, simple words, like a native speaker, advertising, or your own.
 
-By default Russian is translated into English, and other languages into Russian. You can change this in the settings; there are 17 languages.
+By default Russian is translated into English, and other languages into Russian. You can change this in the settings; there are 54 languages, and you choose which of them are shown and in what order.
 
 ![A frame on the screen and its translation](images/region.png)
 
@@ -70,6 +70,11 @@ Works in Chrome, Edge, Opera, Yandex Browser, Brave and Vivaldi. The program put
 * Nothing is sent to the author.
 
 ## What is new
+
+**0.7.0**
+
+* Romanian and 36 more languages.
+* In the settings you choose which languages are shown and in what order.
 
 **0.6.0**
 
