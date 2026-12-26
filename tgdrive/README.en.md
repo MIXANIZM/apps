@@ -4,9 +4,9 @@
 
 A personal cloud drive for Windows and Android. Your files are kept encrypted in your own private Telegram channel, and you use them like an ordinary folder on your computer.
 
-**[Download TgDrive 0.10.5 for Windows](https://github.com/MIXANIZM/apps/releases/download/tgdrive-v0.10.5/TgDrive-Setup.exe)** (Windows 10 and 11, 64-bit, about 14 MB)
+**[Download TgDrive 0.10.6 for Windows](https://github.com/MIXANIZM/apps/releases/download/tgdrive-v0.10.6/TgDrive-Setup.exe)** (Windows 10 and 11, 64-bit, about 14 MB)
 
-**[Download TgDrive 0.10.5 for Android](https://github.com/MIXANIZM/apps/releases/download/tgdrive-v0.10.5/TgDrive.apk)** (Android 11 or newer, less than 1 MB, a trial version)
+**[Download TgDrive 0.10.6 for Android](https://github.com/MIXANIZM/apps/releases/download/tgdrive-v0.10.6/TgDrive.apk)** (Android 11 or newer, less than 1 MB, a trial version)
 
 The program and the app speak Russian only for now. The button names below are given as you will see them.
 
@@ -44,7 +44,7 @@ The program and the app speak Russian only for now. The button names below are g
 Install the program and click «У меня уже есть диск» (I already have a drive). There are two ways:
 
 * **With the recovery password**, if you have set one. Sign in to Telegram, and the program finds the drive itself.
-* **With the recovery key.** After signing in to Telegram also enter the channel address: it is shown in the settings on the first computer.
+* **With the recovery key.** Sign in to the same Telegram account, and the drive is found by itself too.
 
 ## Phone
 
@@ -91,6 +91,12 @@ Everything else is in the right-click menu.
 * Do not delete or edit messages in the drive's channel by hand.
 
 ## What's new
+
+**0.10.6**
+
+* The recovery key can be mailed to yourself without a mail program: enter your address, and the letter opens on the site of Gmail, Yandex, Mail.ru or Outlook. On a computer the key is already copied, you only paste it. On the phone the letter opens in the mail app with the key in it.
+* If the Telegram account already has a drive, the program offers to open it instead of silently creating a second one.
+* Signing in with the key in the Windows program no longer needs the channel address.
 
 **0.10.5**
 
