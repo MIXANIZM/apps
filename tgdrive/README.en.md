@@ -4,11 +4,13 @@
 
 A personal cloud drive for Windows and Android. Your files are kept encrypted in your own private Telegram channel, and you use them like an ordinary folder on your computer.
 
-**[Download TgDrive 0.10.1 for Windows](https://github.com/MIXANIZM/apps/releases/download/tgdrive-v0.10.1/TgDrive-Setup.exe)** (Windows 10 and 11, 64-bit, about 14 MB)
+**[Download TgDrive 0.10.5 for Windows](https://github.com/MIXANIZM/apps/releases/download/tgdrive-v0.10.5/TgDrive-Setup.exe)** (Windows 10 and 11, 64-bit, about 14 MB)
 
-**[Download TgDrive 0.10.4 for Android](https://github.com/MIXANIZM/apps/releases/download/tgdrive-v0.10.4/TgDrive.apk)** (Android 11 or newer, less than 1 MB, a trial version)
+**[Download TgDrive 0.10.5 for Android](https://github.com/MIXANIZM/apps/releases/download/tgdrive-v0.10.5/TgDrive.apk)** (Android 11 or newer, less than 1 MB, a trial version)
 
 The program and the app speak Russian only for now. The button names below are given as you will see them.
+
+> **Do not use your main Telegram account: take a second or even a third one.** In theory Telegram may block it, and the drive would be lost. There are no guarantees at all. Do not keep the only copy of important files here.
 
 ## What it does
 
@@ -30,23 +32,27 @@ The program and the app speak Russian only for now. The button names below are g
 1. Download the setup with the link above and run it. You need neither a GitHub account nor administrator rights. Those are needed only for the signs on files in Explorer, which are optional.
 2. Windows may warn about an unknown publisher: the program has no paid digital signature. Click "More info", then "Run anyway".
 3. Click «Установить» (Install), then «Открыть TgDrive» (Open).
-4. Click «Создать новый ключ» (Create a new key). Your files are encrypted with this key.
-5. Sign in to Telegram. You need an `api_id` and an `api_hash`, a free number and password for programs. Get them at [my.telegram.org](https://my.telegram.org): sign in with your phone number, open API development tools and create an application with any name.
-6. Click «Создать канал» (Create a channel). The drive is ready.
+4. Click «Создать новый диск» (Create a new drive). The program leads you step by step.
+5. It asks for an `api_id` and an `api_hash`, a free number and password for programs. They are given at [my.telegram.org](https://my.telegram.org/apps); the pictures show what to press there.
+6. Sign in to Telegram with your number and the code, and click «Создать диск» (Create the drive).
+7. Save the recovery key, for example mail it to yourself.
 
-**Save the recovery key right away**: «Настройки» (Settings), «Показать ключ восстановления» (Show the recovery key). Keep it somewhere other than this computer. Without it the files cannot be opened on another computer or after Windows is reinstalled, and nobody can help, not even the author.
+**Without the recovery key or the recovery password** the files cannot be opened on another computer or after Windows is reinstalled, and nobody can help, not even the author. Both are in «Настройки» (Settings), «Другой компьютер» (Another computer).
 
 ## A second computer
 
-Install the program, click «У меня уже есть ключ» (I already have a key) and paste the recovery key. After signing in to Telegram enter the channel address: it is shown in the settings on the first computer.
+Install the program and click «У меня уже есть диск» (I already have a drive). There are two ways:
+
+* **With the recovery password**, if you have set one. Sign in to Telegram, and the program finds the drive itself.
+* **With the recovery key.** After signing in to Telegram also enter the channel address: it is shown in the settings on the first computer.
 
 ## Phone
 
 1. Download the Android file with the link above and open it. The phone will ask you to allow installing from the browser: the app is not in Google Play. Play Protect may warn about an unknown developer.
-2. Enter the recovery key, then the same `api_id` and `api_hash` as on the computer.
-3. Sign in to Telegram. The app finds the drive's channel itself.
+2. Tap «У меня уже есть диск» (I already have a drive) and use the recovery password or the recovery key. The `api_id` and `api_hash` are the same as on the computer. The app finds the drive's channel itself.
+3. If there is no drive yet, tap «Создать новый диск» (Create a new drive).
 
-The drive has to be created on a computer first. Automatic photo upload, a fingerprint at the start and the rest are switched on in the «Ещё» (More) tab.
+Automatic photo upload, a fingerprint at the start and the rest are switched on in the «Ещё» (More) tab.
 
 ## Keys
 
@@ -85,6 +91,14 @@ Everything else is in the right-click menu.
 * Do not delete or edit messages in the drive's channel by hand.
 
 ## What's new
+
+**0.10.5**
+
+* A clear first start, step by step and with pictures. The Telegram site opens with a button, and `api_id` and `api_hash` can be pasted both at once.
+* A drive can be created on the phone too, without a computer.
+* A recovery password: on a new device signing in to Telegram and this password are enough. It can be changed.
+* The recovery key can be mailed to yourself.
+* In the Android app the trash can be emptied, or only the selected files deleted for good.
 
 **0.10.4, Android only**
 
