@@ -6,7 +6,7 @@ A personal cloud drive for Windows and Android. Your files are kept encrypted in
 
 **[Download TgDrive 0.10.1 for Windows](https://github.com/MIXANIZM/apps/releases/download/tgdrive-v0.10.1/TgDrive-Setup.exe)** (Windows 10 and 11, 64-bit, about 14 MB)
 
-**[Download TgDrive 0.10.3 for Android](https://github.com/MIXANIZM/apps/releases/download/tgdrive-v0.10.3/TgDrive.apk)** (Android 11 or newer, less than 1 MB, a trial version)
+**[Download TgDrive 0.10.4 for Android](https://github.com/MIXANIZM/apps/releases/download/tgdrive-v0.10.4/TgDrive.apk)** (Android 11 or newer, less than 1 MB, a trial version)
 
 The program and the app speak Russian only for now. The button names below are given as you will see them.
 
@@ -85,6 +85,11 @@ Everything else is in the right-click menu.
 * Do not delete or edit messages in the drive's channel by hand.
 
 ## What's new
+
+**0.10.4, Android only**
+
+* The folders for automatic photo upload are chosen in a tree: a checkbox on the left, and a tap on the name opens the folders inside. A ticked folder is taken together with new folders that appear in it.
+* The camera stands apart from screenshots, downloads and pictures from messengers. The usual choice, the camera, takes only its own folder.
 
 **0.10.3, Android only**
 
