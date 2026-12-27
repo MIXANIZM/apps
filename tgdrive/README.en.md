@@ -4,7 +4,7 @@
 
 A personal cloud drive for Windows and Android. Your files are kept encrypted in your own private Telegram channel, and you use them like an ordinary folder on your computer.
 
-**[Download TgDrive 0.10.7 for Windows](https://github.com/MIXANIZM/apps/releases/download/tgdrive-v0.10.7/TgDrive-Setup.exe)** (Windows 10 and 11, 64-bit, about 14 MB)
+**[Download TgDrive 0.10.8 for Windows](https://github.com/MIXANIZM/apps/releases/download/tgdrive-v0.10.8/TgDrive-Setup.exe)** (Windows 10 and 11, 64-bit, about 14 MB)
 
 **[Download TgDrive 0.10.6 for Android](https://github.com/MIXANIZM/apps/releases/download/tgdrive-v0.10.6/TgDrive.apk)** (Android 11 or newer, less than 1 MB, a trial version)
 
@@ -76,7 +76,7 @@ The page connects only to Telegram and keeps the sign-in and the drive key in th
 |---|---|
 | `Enter` | Open a file or folder |
 | `F2` | Rename |
-| `Delete` | Move to the trash |
+| `Delete` | Delete: only from this computer or everywhere, the program asks |
 | `Ctrl+A` | Select all |
 | `Ctrl+X`, `Ctrl+V` | Move to another folder |
 | `Ctrl+Shift+N` | New folder |
@@ -107,6 +107,13 @@ Everything else is in the right-click menu.
 * Do not delete or edit messages in the drive's channel by hand.
 
 ## What's new
+
+**0.10.8, Windows**
+
+* Deleting in Explorer no longer deletes the file from the cloud without asking: it goes only from this computer, and a small window near the clock asks whether to delete it everywhere. Without an answer the file stays in the cloud. In the settings you can choose to be asked, to delete everywhere, or to keep files in the cloud.
+* Deleting in the program window offers to delete from this computer or everywhere.
+* The folder on the computer no longer downloads the whole drive by itself. Files are shown with a cloud sign and are downloaded when you open them or ask for it. The program asks before it downloads the whole drive.
+* The transfers window shows the whole list: how many files are done, the percentage of each and of all together.
 
 **0.10.7, Windows**
 
