@@ -8,6 +8,8 @@ A personal cloud drive for Windows and Android. Your files are kept encrypted in
 
 **[Download TgDrive 0.10.6 for Android](https://github.com/MIXANIZM/apps/releases/download/tgdrive-v0.10.6/TgDrive.apk)** (Android 11 or newer, less than 1 MB, a trial version)
 
+**[On an iPhone](#iphone)** it opens as a web page, without the App Store (a trial version)
+
 The program and the app speak Russian only for now. The button names below are given as you will see them.
 
 > **Do not use your main Telegram account: take a second or even a third one.** In theory Telegram may block it, and the drive would be lost. There are no guarantees at all. Do not keep the only copy of important files here.
@@ -53,6 +55,20 @@ Install the program and click «У меня уже есть диск» (I alread
 3. If there is no drive yet, tap «Создать новый диск» (Create a new drive).
 
 Automatic photo upload, a fingerprint at the start and the rest are switched on in the «Ещё» (More) tab.
+
+## iPhone
+
+There is no app in the App Store. Use the page https://mxdrive.pages.dev and put it on the Home Screen. **This is a trial version: it has not been tested on a real iPhone yet.**
+
+1. Open https://mxdrive.pages.dev in Safari.
+2. Tap Share, the square with an arrow pointing up. If you do not see it, tap «⋯» first.
+3. Choose “Add to Home Screen”, then “Add”. If it is not there, scroll the list down.
+4. Open the new icon «Мои файлы» (My files) and sign in there: a sign-in made in Safari does not carry over.
+5. Tap «У меня уже есть диск» (I already have a drive) or «Создать новый диск» (Create a new drive) and follow the steps.
+
+New photos are not uploaded in the background, iOS does not let web pages do that: add them with the “+” button and keep the page open while files are on their way.
+
+The page connects only to Telegram and keeps the sign-in and the drive key in the browser on your device. Check the address: enter your number, code and key only at https://mxdrive.pages.dev.
 
 ## Keys
 
