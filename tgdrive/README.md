@@ -4,7 +4,7 @@
 
 Личный облачный диск для Windows и Android. Файлы лежат зашифрованными в вашем собственном закрытом канале Telegram, а пользуетесь вы ими как обычной папкой на компьютере.
 
-**[Скачать TgDrive 0.10.8 для Windows](https://github.com/MIXANIZM/apps/releases/download/tgdrive-v0.10.8/TgDrive-Setup.exe)** (Windows 10 и 11, 64 бита, около 14 МБ)
+**[Скачать TgDrive 0.10.9 для Windows](https://github.com/MIXANIZM/apps/releases/download/tgdrive-v0.10.9/TgDrive-Setup.exe)** (Windows 10 и 11, 64 бита, около 14 МБ)
 
 **[Скачать TgDrive 0.10.6 для Android](https://github.com/MIXANIZM/apps/releases/download/tgdrive-v0.10.6/TgDrive.apk)** (Android 11 и новее, меньше 1 МБ, пробная версия)
 
@@ -105,6 +105,11 @@
 * Не удаляйте и не меняйте сообщения в канале диска руками.
 
 ## Что нового
+
+**0.10.9, Windows**
+
+* В меню Проводника видно, где файл сейчас: у нужной строки стоит «(сейчас так)».
+* Значок файла меняется сам после выбора в меню, обновлять окно Проводника больше не нужно. Знак скачанного файла появляется сразу, а не когда скачаются все.
 
 **0.10.8, Windows**
 
