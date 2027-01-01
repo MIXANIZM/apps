@@ -4,9 +4,9 @@
 
 A personal cloud drive for Windows and Android. Your files are kept encrypted in your own private Telegram channel, and you use them like an ordinary folder on your computer.
 
-**[Download TgDrive 0.10.12 for Windows](https://github.com/MIXANIZM/apps/releases/download/tgdrive-v0.10.12/TgDrive-Setup.exe)** (Windows 10 and 11, 64-bit, about 14 MB)
+**[Download TgDrive 0.10.13 for Windows](https://github.com/MIXANIZM/apps/releases/download/tgdrive-v0.10.13/TgDrive-Setup.exe)** (Windows 10 and 11, 64-bit, about 16 MB)
 
-**[Download TgDrive 0.10.6 for Android](https://github.com/MIXANIZM/apps/releases/download/tgdrive-v0.10.6/TgDrive.apk)** (Android 11 or newer, less than 1 MB, a trial version)
+**[Download TgDrive 0.10.13 for Android](https://github.com/MIXANIZM/apps/releases/download/tgdrive-v0.10.13/TgDrive.apk)** (Android 11 or newer, less than 1 MB, a trial version)
 
 **[On an iPhone](#iphone)** it opens as a web page, without the App Store (a trial version)
 
@@ -107,6 +107,12 @@ Everything else is in the right-click menu.
 * Do not delete or edit messages in the drive's channel by hand.
 
 ## What's new
+
+**0.10.13**
+
+* **A large drive opens faster.** The page and the Android app show the last list of files at once and read what is new in the background. The Windows program, too, asks Telegram only for changes.
+* **A map of the drive.** The Windows program puts a sealed list of all files into the channel, and a new device reads that one file instead of thousands of messages.
+* **Moving from Yandex Disk** (trial) goes in two lanes: the largest files and the smallest at the same time. It shows the volume and roughly how much time is left.
 
 **0.10.12, Windows**
 
