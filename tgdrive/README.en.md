@@ -4,7 +4,7 @@
 
 A personal cloud drive for Windows and Android. Your files are kept encrypted in your own private Telegram channel, and you use them like an ordinary folder on your computer.
 
-**[Download TgDrive 0.10.10 for Windows](https://github.com/MIXANIZM/apps/releases/download/tgdrive-v0.10.10/TgDrive-Setup.exe)** (Windows 10 and 11, 64-bit, about 14 MB)
+**[Download TgDrive 0.10.11 for Windows](https://github.com/MIXANIZM/apps/releases/download/tgdrive-v0.10.11/TgDrive-Setup.exe)** (Windows 10 and 11, 64-bit, about 14 MB)
 
 **[Download TgDrive 0.10.6 for Android](https://github.com/MIXANIZM/apps/releases/download/tgdrive-v0.10.6/TgDrive.apk)** (Android 11 or newer, less than 1 MB, a trial version)
 
@@ -107,6 +107,13 @@ Everything else is in the right-click menu.
 * Do not delete or edit messages in the drive's channel by hand.
 
 ## What's new
+
+**0.10.11, Windows**
+
+* **Moving from Yandex Disk** (trial): “Создать” → “Перенести из Яндекс Диска…”. The program takes the files from Yandex one by one and puts them into TgDrive without haste. Only one file at a time needs room on the computer, and nothing changes in Yandex. It can be interrupted and goes on later.
+* **No more rush for Telegram.** Many files go one by one with pauses. If Telegram asks for a rest, the program waits as long as asked and goes on by itself.
+* **The folder on the computer can be changed with one button**, and a very big one no longer stops the program.
+* **Service folders of other clouds are not sent.** If another cloud already looks after the chosen folder, the program warns you.
 
 **0.10.10, Windows**
 
