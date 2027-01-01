@@ -4,7 +4,7 @@
 
 A personal cloud drive for Windows and Android. Your files are kept encrypted in your own private Telegram channel, and you use them like an ordinary folder on your computer.
 
-**[Download TgDrive 0.10.14 for Windows](https://github.com/MIXANIZM/apps/releases/download/tgdrive-v0.10.14/TgDrive-Setup.exe)** (Windows 10 and 11, 64-bit, about 16 MB)
+**[Download TgDrive 0.10.15 for Windows](https://github.com/MIXANIZM/apps/releases/download/tgdrive-v0.10.15/TgDrive-Setup.exe)** (Windows 10 and 11, 64-bit, about 16 MB)
 
 **[Download TgDrive 0.10.13 for Android](https://github.com/MIXANIZM/apps/releases/download/tgdrive-v0.10.13/TgDrive.apk)** (Android 11 or newer, less than 1 MB, a trial version)
 
@@ -107,6 +107,10 @@ Everything else is in the right-click menu.
 * Do not delete or edit messages in the drive's channel by hand.
 
 ## What's new
+
+**0.10.15, Windows**
+
+* **Moving from Yandex Disk without what Picasa leaves behind.** One check box leaves out all `.picasaoriginals`, `.picasa.ini` and `__MACOSX`. It is also there while a transfer is going on, no need to start anew. It is off at first: `.picasaoriginals` holds photos as they were before they were edited.
 
 **0.10.14, Windows**
 

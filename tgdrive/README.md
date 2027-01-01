@@ -4,7 +4,7 @@
 
 Личный облачный диск для Windows и Android. Файлы лежат зашифрованными в вашем собственном закрытом канале Telegram, а пользуетесь вы ими как обычной папкой на компьютере.
 
-**[Скачать TgDrive 0.10.14 для Windows](https://github.com/MIXANIZM/apps/releases/download/tgdrive-v0.10.14/TgDrive-Setup.exe)** (Windows 10 и 11, 64 бита, около 16 МБ)
+**[Скачать TgDrive 0.10.15 для Windows](https://github.com/MIXANIZM/apps/releases/download/tgdrive-v0.10.15/TgDrive-Setup.exe)** (Windows 10 и 11, 64 бита, около 16 МБ)
 
 **[Скачать TgDrive 0.10.13 для Android](https://github.com/MIXANIZM/apps/releases/download/tgdrive-v0.10.13/TgDrive.apk)** (Android 11 и новее, меньше 1 МБ, пробная версия)
 
@@ -107,6 +107,10 @@
 * Не удаляйте и не меняйте сообщения в канале диска руками.
 
 ## Что нового
+
+**0.10.15, Windows**
+
+* **Перенос из Яндекс Диска без мусора Picasa.** Одной галочкой пропускаются все `.picasaoriginals`, `.picasa.ini` и `__MACOSX`. Она есть и в окне идущего переноса, начинать заново не нужно. Сама она не включена: в `.picasaoriginals` лежат снимки, какими они были до правки.
 
 **0.10.14, Windows**
 
